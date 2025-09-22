@@ -1,8 +1,6 @@
 # Product Recommender with RAG & LLMOps
 
-This repository contains a product recommender system built using RAG (Retrieval-Augmented Generation), LLMOps, and other modern tools like Prometheus, Grafana, Kubernetes, Hugging Face, and 
-
-## Groq.
+This repository contains a product recommender system built using RAG (Retrieval-Augmented Generation), LLMOps, and other modern tools like Prometheus, Grafana, Kubernetes, Hugging Face, and Groq.
 
 ### Features:
 
