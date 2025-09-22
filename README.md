@@ -77,7 +77,10 @@ Groq
 - **Install Docker**
 
   - Search: "Install Docker on Ubuntu"
-  - Open the first official Docker website (docs.docker.com)
+  - [Install docker](https://docs.docker.com/engine/install/ubuntu/)
+
+  #manage-docker-as-a-non-root-user
+  - [Post install](https://docs.docker.com/engine/install/linux-postinstall/)
   - Scroll down and copy the **first big command block** and paste into your VM terminal
   - Then copy and paste the **second command block**
   - Then run the **third command** to test Docker:
@@ -115,7 +118,7 @@ Groq
 
 - **Install Minikube**
 
-  - Open browser and search: `Install Minikube`
+  - [Install Minikube](https://minikube.sigs.k8s.io/docs/start/?arch=%2Flinux%2Fx86-64%2Fstable%2Fbinary+download)
   - Open the first official site (minikube.sigs.k8s.io) with `minikube start` on it
   - Choose:
     - **OS:** Linux
@@ -137,7 +140,7 @@ Groq
 
 - **Install kubectl**
 
-  - Search: `Install kubectl`
+  - [Install kubectl](https://kubernetes.io/docs/tasks/tools/install-kubectl-linux/)
   - Run the first command with `curl` from the official Kubernetes docs
   - Run the second command to validate the download
   - Instead of installing manually, go to the **Snap section** (below on the same page)
@@ -183,12 +186,15 @@ eval $(minikube docker-env)
 
 docker build -t flask-app:latest .
 
+
 kubectl create secret generic llmops-secrets \
-  --from-literal=GROQ_API_KEY="" \
+  --from-literal=ASTRA_DB_API_ENDPOINT="" \
   --from-literal=ASTRA_DB_APPLICATION_TOKEN="" \
   --from-literal=ASTRA_DB_KEYSPACE="default_keyspace" \
-  --from-literal=ASTRA_DB_API_ENDPOINT="" \
-  --from-literal=HF_TOKEN="" \
+  --from-literal=ASTRA_COLLECTION_NAME="product_recommender" \
+  --from-literal=GROQ_API_KEY="" \
+  --from-literal=EMBEDDING_MODEL="BAAI/bge-base-en-v1.5" \
+  --from-literal=RAG_MODEL="openai/gpt-oss-20b"\
   --from-literal=HUGGINGFACEHUB_API_TOKEN=""
 
 
