@@ -1,0 +1,4 @@
+.env
+FLIPKART_RECOMMENDER.egg-info/
+.venv
+__pycache__
